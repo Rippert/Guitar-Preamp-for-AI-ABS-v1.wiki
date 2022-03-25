@@ -6,7 +6,7 @@ This repository is intended to document the devolpment and resulting design of a
 
 ## AI-ABS-v1
 
-The [AI-ABS-v1](https://github.com/Audio-Injector/AudioInjector-Analogue-Breakout-Standard) is a standardized interface design for Audio Injector low noise, low latency interface boards designed for the Raspberry Pi line of single board computers. It provides analog interfaces to the two channel Cirrus Logic CS4272 audio codec. This includes differential analog signal inputs and outputs, positive and negative 12VDC power, Common voltage midpoint reference and digital interfaces from the underlying Rasperry Pi.
+The [AI-ABS-v1](https://github.com/Audio-Injector/AudioInjector-Analogue-Breakout-Standard) is a standardized interface design for Audio Injector low noise, low latency interface boards designed for the Raspberry Pi line of single board computers. It provides analog interfaces to sound cards which implement the AI-ABS-v1 standard. This includes differential analog signal inputs and outputs, positive and negative 12VDC power, Common voltage midpoint reference and digital interfaces from the underlying Rasperry Pi.
 
 ## **Motivation**
 
